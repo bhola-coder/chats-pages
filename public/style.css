@@ -1,0 +1,18 @@
+* {
+    margin-left: 20px;
+}
+.chats{
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 16px;
+    -webkit-border-radius: 16px;
+    -moz-border-radius: 16px;
+    -ms-border-radius: 16px;
+    -o-border-radius: 16px;
+    display: inline-block;
+}
+
+.msg{
+    background-color: rgb(237, 231, 62);
+    color: white;
+}
